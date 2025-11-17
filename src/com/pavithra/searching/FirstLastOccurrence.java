@@ -1,3 +1,5 @@
+package com.pavithra.searching;
+
 import java.util.Arrays;
 
 public class FirstLastOccurrence {

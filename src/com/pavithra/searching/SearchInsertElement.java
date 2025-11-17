@@ -1,8 +1,10 @@
+package com.pavithra.searching;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class SearchInsertElement {
     public static void main(String[] args) {
-        Solution sol = new Solution();
+        Solution2 sol = new Solution2();
 
         int[] nums = {1, 3, 5, 6};
         int target = 2;
@@ -14,7 +16,7 @@ public class SearchInsertElement {
 }
 
 
-    class Solution {
+    class Solution2 {
         public int searchInsert(int[] nums, int target) {
             int start = 0;
             int end = nums.length - 1;
